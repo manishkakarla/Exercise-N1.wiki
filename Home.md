@@ -19,7 +19,7 @@ Welcome to the Exercise-N1 wiki!
 ![](https://github.com/manishkakarla/Exercise-N1/blob/master/screenshots/5.png)
 
 ### b) heroku create (This will create the heroku app .)
-![](https://github.com/manishkakarla/Exercise-N1/blob/master/screenshots/5.png)
+![](https://github.com/manishkakarla/Exercise-N1/blob/master/screenshots/6.png)
 ### c) git push heroku master (To deploy your app to Heroku, you typically use the git push command to push the code from your local repository’s master or main branch to your heroku remote.)
 ![](https://github.com/manishkakarla/Exercise-N1/blob/master/screenshots/Screenshot%20(214).png)
 ![](https://github.com/manishkakarla/Exercise-N1/blob/master/screenshots/Screenshot%20(215).png)
