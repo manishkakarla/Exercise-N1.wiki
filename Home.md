@@ -1,6 +1,8 @@
 Welcome to the Exercise-N1 wiki!
 
 # [Heroku-Express](https://github.com/manishkakarla/Exercise-N1/wiki/Heroku-Express)
+# [Database-Console](https://github.com/manishkakarla/Exercise-N1/wiki/Database-console)
+# 1. Heroku-Express
 ## Step 1: Create a project with express and nodejs
 ## Step 2: Install all the required dependencies using npm i express mongodb mongoose ejs
 ![](https://github.com/manishkakarla/Exercise-N1/blob/master/screenshots/1.png)
@@ -29,7 +31,7 @@ Welcome to the Exercise-N1 wiki!
 ![](https://github.com/manishkakarla/Exercise-N1/blob/master/screenshots/Screenshot%20(213).png)
 ![](https://github.com/manishkakarla/Exercise-N1/blob/master/screenshots/Screenshot%20(222).png)
 
-# Database Console
+# 2.Database Console
 ## 1. Sign in to your mongoDb Atlas account using the url
 [https://account.mongodb.com/account/login](https://account.mongodb.com/account/login)
 ## 2. Click on create a new cluster, then a new cluster would get created for the project
